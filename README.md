@@ -1,0 +1,2 @@
+# semifin
+clone push pull
